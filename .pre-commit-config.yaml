@@ -20,7 +20,7 @@ repos:
   # sed rewriting of properties.xml, trap-based restore, PID liveness polling --
   # and none of it is covered by a test.
   - repo: https://github.com/koalaman/shellcheck-precommit
-    rev: v0.11.0
+    rev: v0.12.0
     hooks:
       - id: shellcheck
 
